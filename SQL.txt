@@ -1,0 +1,5 @@
+USE project_hr_analytics;
+
+SELECT *
+FROM HR;
+SELECT COUNT(*) FROM HR;
